@@ -1,0 +1,35 @@
+# Accent and UI colors
+accent = "#1737a5"
+active_border_color = "#2c57ec"
+active_tab_background = "#1737a5"
+
+# Cursor colors
+cursor = "#161d1d"
+
+# Primary colors
+foreground = "#161d1d"
+background = "#faf9fa"
+
+# Selection colors
+selection_foreground = "#faf9fa"
+selection_background = "#1737a5"
+
+# Normal colors (ANSI 0-7)
+color0 = "#faf9fa"
+color1 = "#d36f09"
+color2 = "#169c4b"
+color3 = "#c28c05"
+color4 = "#1737a5"
+color5 = "#5c179c"
+color6 = "#169c95"
+color7 = "#161d1d"
+
+# Bright colors (ANSI 8-15)
+color8 = "#99666c"
+color9 = "#ff9d39"
+color10 = "#1ab354"
+color11 = "#ffc024"
+color12 = "#2c57ec"
+color13 = "#8b26e9"
+color14 = "#149f98"
+color15 = "#161d1d"

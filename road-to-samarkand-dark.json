@@ -1,0 +1,46 @@
+{
+  "name": "road-to-samarkand-dark",
+  "timestamp": 1772762649024,
+  "palette": {
+    "colors": [
+      "#121617",
+      "#d36f09",
+      "#169c4b",
+      "#c28c05",
+      "#1737a5",
+      "#5c179c",
+      "#169c95",
+      "#f4f1f1",
+      "#7b9b9d",
+      "#ff9d39",
+      "#1ab354",
+      "#ffc024",
+      "#2c57ec",
+      "#8b26e9",
+      "#149f98",
+      "#f4f1f1"
+    ],
+    "wallpaper": "/home/dooshka/Wallpapers/road-to-samarkand.png",
+    "wallpaperUrl": null,
+    "wallpaperSource": "local",
+    "lightMode": false,
+    "lockedColors": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}
